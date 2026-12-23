@@ -7,6 +7,7 @@ Leetcode Problems Solved
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/VKG1487/Leetcode-Problems-Solved/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0049-group-anagrams](https://github.com/VKG1487/Leetcode-Problems-Solved/tree/master/0049-group-anagrams) |
+| [0125-valid-palindrome](https://github.com/VKG1487/Leetcode-Problems-Solved/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/VKG1487/Leetcode-Problems-Solved/tree/master/0242-valid-anagram) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/VKG1487/Leetcode-Problems-Solved/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 ## Sliding Window
@@ -110,6 +111,7 @@ Leetcode Problems Solved
 | [0011-container-with-most-water](https://github.com/VKG1487/Leetcode-Problems-Solved/tree/master/0011-container-with-most-water) |
 | [0042-trapping-rain-water](https://github.com/VKG1487/Leetcode-Problems-Solved/tree/master/0042-trapping-rain-water) |
 | [0075-sort-colors](https://github.com/VKG1487/Leetcode-Problems-Solved/tree/master/0075-sort-colors) |
+| [0125-valid-palindrome](https://github.com/VKG1487/Leetcode-Problems-Solved/tree/master/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/VKG1487/Leetcode-Problems-Solved/tree/master/0141-linked-list-cycle) |
 | [0189-rotate-array](https://github.com/VKG1487/Leetcode-Problems-Solved/tree/master/0189-rotate-array) |
 | [0234-palindrome-linked-list](https://github.com/VKG1487/Leetcode-Problems-Solved/tree/master/0234-palindrome-linked-list) |
